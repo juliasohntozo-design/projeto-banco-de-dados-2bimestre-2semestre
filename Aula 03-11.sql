@@ -1,8 +1,8 @@
-# Atividade prática — Manipulação de dados na biblioteca
+-- Atividade prática — Manipulação de dados na biblioteca - continuação da aula do dia 27 de outubro
  
 SELECT * FROM tb_livros;
  
-# Etapa 1 — Exclusão, limpeza e recarga inicial
+-- Etapa 1 — Exclusão, limpeza e recarga inicial
  
 -- 1. A tabela possui dois cadastros do livro “O Cortiço”. Utilize DELETE para remover somente o registro de id = 71, preservando o registro de id = 3.
  
@@ -92,7 +92,7 @@ SELECT
 COUNT(*)
 FROM tb_livros;
  
-# Etapa 2 — Inserção de novos livros
+-- Etapa 2 — Inserção de novos livros
  
 -- 4. Insira o livro “A Montanha Mágica”, de Thomas Mann, publicado em 1924, utilizando o id = 72 e marcando-o como disponível.
  
@@ -124,7 +124,7 @@ INSERT INTO tb_livros (id, titulo, autor, ano_publicacao, disponivel)
 VALUE
 (76, "Horizontes do Amanhã", "Albert Camus", 2020, FALSE);
  
-# Etapa 3 — Consultas e análise do catálogo
+-- Etapa 3 — Consultas e análise do catálogo
  
 -- 9. Conte quantos livros estão disponíveis para empréstimo neste momento.
  
@@ -160,7 +160,7 @@ FROM tb_livros
 GROUP BY autor
 HAVING quantidade_livros > 2;
  
-# Etapa 4 — Atualizações básicas
+-- Etapa 4 — Atualizações básicas
  
 -- 13. Marque o livro “Dom Casmurro” como indisponível.
  
@@ -198,7 +198,7 @@ UPDATE tb_livros
 SET titulo = "O Senhor dos Anéis: A Sociedade do Anel"
 WHERE id = 18;
  
-# Etapa 5 — Atualizações com filtros e subqueries
+-- Etapa 5 — Atualizações com filtros e subqueries
  
 -- 19. Marque como indisponíveis os livros da autora J.K. Rowling publicados antes de 1999.
  
@@ -287,7 +287,7 @@ SET titulo = CONCAT(titulo, " (Coleção Especial)")
 WHERE titulo LIKE "%Senhor%"
 OR titulo LIKE "%Nárnia%";
  
-# Etapa 6 — Exclusões específicas e com múltiplas condições
+-- Etapa 6 — Exclusões específicas e com múltiplas condições
  
 -- 30. Exclua o livro “O Código Da Vinci” da base de dados.
  
@@ -340,7 +340,7 @@ DELETE FROM tb_livros
 WHERE disponivel = FALSE
 AND ano_publicacao >= 2000;
  
-# Etapa 7 — Exclusão com subquery e coleção temática
+-- Etapa 7 — Exclusão com subquery e coleção temática
  
 -- 39. Exclua todos os livros dos autores que, neste momento da atividade, possuem mais de dois registros cadastrados. Utilize uma subquery com GROUP BY e HAVING COUNT(*) > 2. Considere o conteúdo atual da tabela, após todas as operações anteriores.
  
