@@ -58,9 +58,6 @@ Continuação da atividade de biblioteca iniciada na aula de 27 de outubro.
 
 > **Atenção:** alguns scripts criam bancos e tabelas, enquanto outros atualizam, excluem ou limpam registros. Leia os comandos antes de executá-los e utilize uma base de estudo, especialmente ao executar `UPDATE`, `DELETE` ou `TRUNCATE`.
 
-## 📊 Apresentações acadêmicas
-
-Este repositório também pode reunir materiais de apoio aos trabalhos, como apresentações em **PowerPoint (`.pptx`)** e versões em **PDF (`.pdf`)**. Esses arquivos podem ser adicionados junto aos scripts SQL para facilitar a consulta e a visualização dos conteúdos apresentados em aula.
 
 ## 🎯 Objetivo
 
