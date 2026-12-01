@@ -1,65 +1,71 @@
-# Trabalhos Acadêmicos — Banco de Dados II
+# Banco de Dados II — Trabalhos Acadêmicos
 
-Este repositório reúne atividades acadêmicas desenvolvidas durante as aulas de **Banco de Dados II**, com foco na prática de consultas SQL utilizando o MySQL.
+Repositório com atividades práticas desenvolvidas na disciplina de **Banco de Dados II**, durante o 2º bimestre do 2º semestre. Os exercícios utilizam SQL e bases didáticas para praticar consultas e manipulação de dados relacionais.
 
-Os arquivos apresentam exercícios com bases de dados didáticas, comandos de manipulação e consultas para análise de informações.
+## 📂 Conteúdo do repositório
 
-## 📚 Conteúdo do repositório
+### `Aula 8: 20 de outubro.sql` — Missões SQL: produtos e estoque
 
-### `Aula 8_ 20 de outubro.sql` — Missões SQL
+Atividade prática com a tabela `produtos`, contendo nome, categoria, preço e quantidade em estoque.
 
-Atividade prática com uma tabela de produtos de uma loja.
-
-**Principais conteúdos:**
+**Conteúdos praticados:**
 - Criação de banco de dados e tabela;
-- Inserção e consulta de dados;
-- Funções de arredondamento: `FLOOR()` e `CEILING()`;
-- Funções de agregação: `COUNT()`, `SUM()` e `AVG()`;
-- Agrupamento de dados com `GROUP BY`;
-- Filtros de grupos com `HAVING`;
+- Inserção e consulta de registros;
+- Funções `FLOOR()` e `CEILING()`;
+- Funções de agregação, como `COUNT()` e `AVG()`;
+- Agrupamento com `GROUP BY`;
 - Condições com `CASE`;
-- Cálculo de estoque, kits, caixas e reposição;
-- Elaboração de um relatório de estoque por categoria.
+- Cálculo de caixas completas, kits e pacotes;
+- Consultas e relatórios relacionados ao estoque.
 
-A atividade utiliza a tabela `produtos`, com informações como nome, categoria, preço e quantidade em estoque.
+O script utiliza o banco `bd_missoes_loja` e não depende de relacionamentos entre tabelas.
 
-### `Aula 10_ 27 de outubro.sql` — Atualizações e consultas em livros
+### `Aula 10: 27 de outubro.sql` — Manipulação de dados de livros
 
-Atividade prática utilizando uma tabela de livros para trabalhar atualização e análise de registros.
+Atividade com a tabela `tb_livros`, que reúne informações de livros, autores, ano de publicação e disponibilidade.
 
-**Principais conteúdos:**
+**Conteúdos praticados:**
 - Criação de banco de dados e tabela;
 - Inserção de registros;
 - Atualização de dados com `UPDATE`;
-- Condições com `WHERE`;
-- Busca de padrões com `LIKE`;
+- Filtros com `WHERE` e `LIKE`;
 - Manipulação de texto com `CONCAT()` e `UPPER()`;
 - Consultas com `SELECT`;
-- Funções de agregação e agrupamento;
-- Uso de `GROUP BY`, `HAVING` e `ORDER BY`;
-- Consultas com subquery;
-- Análise de disponibilidade, autores e anos de publicação.
+- Agrupamentos, ordenação e funções de agregação;
+- Consultas com subquery.
 
-A atividade utiliza a tabela `tb_livros`, contendo título, autor, ano de publicação e disponibilidade.
+### `Aula 03-11.sql` — Continuação: manipulação da biblioteca
 
-## 🛠️ Tecnologias utilizadas
+Continuação da atividade de biblioteca iniciada na aula de 27 de outubro.
+
+**Conteúdos praticados:**
+- Exclusão específica de registros com `DELETE`;
+- Limpeza de dados com `TRUNCATE`;
+- Recarga de registros com `INSERT`;
+- Consulta e conferência da quantidade de livros cadastrados.
+
+## 🛠️ Tecnologias
 
 - SQL
 - MySQL 8.0+
 
-## ▶️ Como executar
+## ▶️ Como executar os scripts
 
-1. Instale ou abra um ambiente compatível com **MySQL 8.0 ou superior**.
-2. Abra o arquivo `.sql` desejado em uma ferramenta de banco de dados, como MySQL Workbench.
-3. Execute o script para criar o banco, as tabelas e inserir os dados.
-4. Execute as consultas para acompanhar os resultados.
+1. Abra o **MySQL Workbench** ou outra ferramenta compatível com MySQL.
+2. Abra o arquivo `.sql` que deseja executar.
+3. Execute o script em um banco de dados de estudo.
+4. Confira os resultados das consultas na ferramenta.
 
-> **Atenção:** o arquivo da Aula 10 contém diversos comandos `UPDATE` que modificam os registros. Execute o script em uma base de estudo, pois a ordem das instruções pode alterar os resultados das consultas seguintes.
+> **Atenção:** alguns scripts criam bancos e tabelas, enquanto outros atualizam, excluem ou limpam registros. Leia os comandos antes de executá-los e utilize uma base de estudo, especialmente ao executar `UPDATE`, `DELETE` ou `TRUNCATE`.
 
-## 🎯 Objetivo acadêmico
+## 📊 Apresentações acadêmicas
 
-O objetivo dos trabalhos é desenvolver a prática de escrita e leitura de consultas SQL, compreender a manipulação de dados relacionais e aplicar funções e filtros para obter informações úteis a partir de bases de dados.
+Este repositório também pode reunir materiais de apoio aos trabalhos, como apresentações em **PowerPoint (`.pptx`)** e versões em **PDF (`.pdf`)**. Esses arquivos podem ser adicionados junto aos scripts SQL para facilitar a consulta e a visualização dos conteúdos apresentados em aula.
+
+## 🎯 Objetivo
+
+Organizar os trabalhos acadêmicos e registrar a prática dos conceitos de SQL, desde a criação e consulta de tabelas até a atualização, exclusão e análise de dados.
 
 ---
 
-Repositório destinado à organização e apresentação de atividades acadêmicas.
+Repositório para fins acadêmicos e de aprendizagem
